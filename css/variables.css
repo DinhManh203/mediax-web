@@ -1,0 +1,33 @@
+:root {
+  /* Palette — Phương án A (MediaX AI Wireframe) */
+  --color-ink: #131314;
+  --color-primary: #DD0710;
+  --color-primary-hover: #B0060D;
+  --color-bg: #FFFFFF;
+  --color-surface: #F5F5F6;
+  --color-surface-alt: #E6E6EA;
+  --color-muted: #4A4A4F;
+  --color-muted-dark: #C4C4CA;
+  --color-border: #DEDEE2;
+  --color-border-input: #76767C;
+  --color-border-dark: #4A4A4F;
+  --color-border-dark-soft: #34343A;
+
+  /* Typography */
+  --font-main: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-h1: clamp(28px, 21.6px + 2.39vw, 56px);
+  --text-h2: clamp(24px, 21.2px + 1.03vw, 36px);
+  --text-h3: clamp(18px, 17.1px + 0.34vw, 22px);
+  --text-lead: clamp(16px, 15.1px + 0.34vw, 20px);
+  --text-body: clamp(15px, 14.5px + 0.17vw, 17px);
+  --text-sm: 14px;
+
+  /* Layout */
+  --container-width: 1280px;
+  --header-height: 76px;
+  --header-z: 1000;
+  --radius: 6px;
+  --radius-lg: 8px;
+}

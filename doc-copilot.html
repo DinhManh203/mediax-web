@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hỏi đáp tài liệu nội bộ bằng AI | Doc Copilot – MediaX AI</title>
+  <meta name="description" content="Doc Copilot đọc quy chế, hợp đồng, tài liệu kỹ thuật của doanh nghiệp và trả lời bằng tiếng Việt, kèm vị trí trang gốc để anh/chị kiểm tra lại.">
+  <link rel="shortcut icon" href="assets/images/fav.png" type="image/png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="MediaX AI">
+  <meta property="og:title" content="Hỏi đáp tài liệu nội bộ bằng AI | Doc Copilot – MediaX AI">
+  <meta property="og:image" content="https://mediax.com.vn/assets/images/banner.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Doc Copilot",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "url": "https://doccopilot.mediax.com.vn",
+    "description": "Doc Copilot đọc quy chế, hợp đồng, tài liệu kỹ thuật của doanh nghiệp và trả lời bằng tiếng Việt, kèm vị trí trang gốc.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "MediaX AI",
+      "url": "https://mediax.com.vn/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <!-- Hero + Demo tương tác -->
+    <section class="wrap page-hero page-hero--wide-gap split-row split-row--top">
+      <div class="stack-md" style="flex:1 1 560px;min-width:0">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Trang&nbsp;chủ</a> / <span>Sản&nbsp;phẩm</span> / <span>Doc&nbsp;Copilot</span>
+        </nav>
+        <h1 class="t-h1">
+          <span class="cum">Hỏi&nbsp;đáp tài&nbsp;liệu&nbsp;nội&nbsp;bộ</span>
+          <span class="cum">bằng&nbsp;AI,</span>
+          <span class="cum">câu&nbsp;trả&nbsp;lời</span>
+          <span class="cum hep">có trích&nbsp;dẫn&nbsp;nguồn</span>
+        </h1>
+        <p class="t-lead t-muted">Doc&nbsp;Copilot đọc&nbsp;quy&nbsp;chế, hợp&nbsp;đồng, tài&nbsp;liệu&nbsp;kỹ&nbsp;thuật của&nbsp;doanh&nbsp;nghiệp và&nbsp;trả&nbsp;lời bằng&nbsp;tiếng&nbsp;Việt, kèm&nbsp;vị&nbsp;trí trang&nbsp;gốc để&nbsp;anh/chị kiểm&nbsp;tra&nbsp;lại.</p>
+        <div class="btn-group">
+          <a class="btn" href="https://doccopilot.mediax.com.vn" target="_blank" rel="noopener">Dùng&nbsp;thử Doc&nbsp;Copilot</a>
+          <a class="btn2" href="lien-he.html">Đặt&nbsp;lịch demo</a>
+        </div>
+      </div>
+
+      <div class="stack-sm" style="flex:1 1 480px;min-width:0">
+        <div id="copilot-demo" class="box copilot-demo" aria-label="Demo hỏi đáp Doc Copilot">
+          <div class="copilot-demo__sidebar">
+            <span class="t-sm t-muted">TÀI&nbsp;LIỆU&nbsp;MẪU</span>
+            <button type="button" class="copilot-doc-btn is-active" data-doc-key="cloud" aria-pressed="true">Hợp&nbsp;đồng hạ&nbsp;tầng đám&nbsp;mây.pdf</button>
+            <button type="button" class="copilot-doc-btn" data-doc-key="labor" aria-pressed="false">Hợp&nbsp;đồng&nbsp;lao&nbsp;động mẫu.docx</button>
+            <input id="copilot-file-input" type="file" accept=".pdf,.doc,.docx,.txt" hidden>
+            <button type="button" id="copilot-dropzone" class="copilot-dropzone">Kéo thả file&nbsp;để&nbsp;thử</button>
+          </div>
+          <div class="copilot-demo__chat">
+            <div id="copilot-messages" class="copilot-messages" aria-live="polite">
+              <div class="copilot-msg-user">Điều khoản SLA trong hợp đồng hạ tầng đám mây là gì?</div>
+              <div class="copilot-msg-ai">
+                Nhà cung cấp cam kết uptime tối thiểu 99,9%/tháng. Nếu không đạt, chịu phạt 5% giá trị hợp đồng theo quý.
+                <div><span class="copilot-cite-badge">Hợp đồng dịch vụ hạ tầng đám mây · Trang&nbsp;3 · Điều&nbsp;3</span></div>
+              </div>
+            </div>
+            <form id="copilot-form" class="copilot-input-row">
+              <label for="copilot-input" style="position:absolute;width:1px;height:1px;overflow:hidden">Đặt câu hỏi về tài liệu</label>
+              <input id="copilot-input" type="text" placeholder="Đặt câu hỏi về tài liệu…" autocomplete="off">
+              <button type="submit" class="btn" style="min-height:44px">Hỏi</button>
+            </form>
+          </div>
+        </div>
+        <p class="t-sm t-muted">Ví&nbsp;dụ hỏi–đáp trên&nbsp;tài&nbsp;liệu&nbsp;mẫu: hỏi về&nbsp;điều&nbsp;khoản SLA, thanh&nbsp;toán, thử&nbsp;việc hoặc nghỉ&nbsp;phép; câu&nbsp;trả&nbsp;lời luôn dẫn đúng&nbsp;trang và&nbsp;điều&nbsp;khoản&nbsp;gốc.</p>
+      </div>
+    </section>
+
+    <!-- 3 bước hoạt động -->
+    <section class="sec sec--compact sec--surface">
+      <div class="wrap stack-md">
+        <h2 class="t-h2">
+          <span class="cum">Doc&nbsp;Copilot</span>
+          <span class="cum">hoạt&nbsp;động&nbsp;thế&nbsp;nào</span>
+        </h2>
+        <div class="copilot-steps">
+          <article class="box copilot-step-card">
+            <span class="t-sm t-muted">01</span>
+            <h3 class="t-h3">Tải tài&nbsp;liệu&nbsp;lên</h3>
+            <p class="t-body t-muted">PDF, Word và&nbsp;cả&nbsp;bản&nbsp;scan&nbsp;giấy, hệ&nbsp;thống tự nhận&nbsp;dạng&nbsp;chữ. Có&nbsp;thể đồng&nbsp;bộ từ&nbsp;Google&nbsp;Drive,&nbsp;Zalo.</p>
+          </article>
+          <article class="box copilot-step-card">
+            <span class="t-sm t-muted">02</span>
+            <h3 class="t-h3">Đặt&nbsp;câu&nbsp;hỏi bằng&nbsp;tiếng&nbsp;Việt</h3>
+            <p class="t-body t-muted">Hỏi như&nbsp;hỏi đồng&nbsp;nghiệp, không&nbsp;cần&nbsp;từ&nbsp;khóa chính&nbsp;xác.</p>
+          </article>
+          <article class="box copilot-step-card">
+            <span class="t-sm t-muted">03</span>
+            <h3 class="t-h3">Nhận&nbsp;câu&nbsp;trả&nbsp;lời có&nbsp;trích&nbsp;dẫn</h3>
+            <p class="t-body t-muted">Bấm trích&nbsp;dẫn&nbsp;để&nbsp;mở đúng&nbsp;đoạn trong&nbsp;tài&nbsp;liệu&nbsp;gốc.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bảo mật dữ liệu & Kết quả đo được -->
+    <section class="sec sec--compact">
+      <div class="wrap split-row split-row--top">
+        <div class="split-col stack-sm">
+          <h2 class="t-h2">Bảo&nbsp;mật dữ&nbsp;liệu</h2>
+          <ul class="prose-list">
+            <li>Nơi lưu&nbsp;trữ dữ&nbsp;liệu: tại&nbsp;Việt&nbsp;Nam</li>
+            <li>Ai truy&nbsp;cập được&nbsp;tài&nbsp;liệu: phân&nbsp;quyền theo&nbsp;vai&nbsp;trò, phòng&nbsp;ban và&nbsp;cấp&nbsp;bảo&nbsp;mật</li>
+            <li>Dữ&nbsp;liệu có&nbsp;dùng&nbsp;để&nbsp;huấn&nbsp;luyện mô&nbsp;hình không: [cần&nbsp;xác&nbsp;nhận]</li>
+            <li>Triển&nbsp;khai: trên&nbsp;đám&nbsp;mây&nbsp;riêng hoặc&nbsp;tại&nbsp;chỗ (on-premise)</li>
+          </ul>
+        </div>
+
+        <div class="split-col stack-sm">
+          <h2 class="t-h2">Kết&nbsp;quả đo&nbsp;được</h2>
+          <div class="box stack-sm" style="padding:20px">
+            <div class="t-h2">[x]% thời&nbsp;gian&nbsp;tra&nbsp;cứu</div>
+            <div class="t-sm t-muted">Cách&nbsp;đo: [mô&nbsp;tả phép&nbsp;đo, mẫu, thời&nbsp;điểm]</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Đang được sử dụng tại & Tài nguyên -->
+    <section class="sec sec--compact sec--surface">
+      <div class="wrap stack-lg">
+        <div class="copilot-logos">
+          <span class="t-sm t-muted">ĐANG&nbsp;ĐƯỢC&nbsp;SỬ&nbsp;DỤNG&nbsp;TẠI</span>
+          <div class="ph">Logo thật</div>
+          <div class="ph">Logo thật</div>
+          <div class="ph">Logo thật</div>
+          <div class="ph">Logo thật</div>
+        </div>
+
+        <div class="copilot-links">
+          <a class="box copilot-link-card" href="https://doccopilot.mediax.com.vn" target="_blank" rel="noopener">
+            <strong class="t-body">Hướng&nbsp;dẫn&nbsp;sử&nbsp;dụng</strong>
+            <div class="t-sm t-muted" style="margin-top:6px">Tài&nbsp;liệu từng&nbsp;tính&nbsp;năng</div>
+          </a>
+          <a class="box copilot-link-card" href="lien-he.html">
+            <strong class="t-body">Bảng&nbsp;giá</strong>
+            <div class="t-sm t-muted" style="margin-top:6px">[cần&nbsp;xác&nbsp;nhận&nbsp;có công&nbsp;khai giá&nbsp;không]</div>
+          </a>
+          <a class="box copilot-link-card" href="https://doccopilot.mediax.com.vn" target="_blank" rel="noopener">
+            <strong class="t-body">Video giới&nbsp;thiệu Doc&nbsp;Copilot</strong>
+            <div class="t-sm t-muted" style="margin-top:6px">Đặt&nbsp;trên&nbsp;chính trang&nbsp;này [nếu&nbsp;có&nbsp;video]</div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animation.js"></script>
+</body>
+</html>
